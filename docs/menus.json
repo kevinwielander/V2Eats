@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-21T19:55:29.232232",
+  "last_updated": "2026-12-22T17:28:57.127416",
   "llm_provider": "claude",
   "restaurants": [
     {
       "name": "WU Mensa",
       "url": "https://www.wumensa.at/menueplan-english/",
       "items": [],
-      "scraped_at": "2026-12-21T19:55:10.657193",
+      "scraped_at": "2026-12-22T17:28:43.658614",
       "available": true,
       "extraction_method": "LLM (claude)"
     },
@@ -14,17 +14,31 @@
       "name": "DELI Glashaus",
       "url": "https://www.dasglashaus.at/deli",
       "items": [],
-      "scraped_at": "2026-12-21T19:55:13.238924",
-      "available": true,
-      "extraction_method": "LLM (claude)"
+      "scraped_at": "2026-12-22T17:28:44.268953",
+      "available": false,
+      "error": "403 Client Error: Forbidden for url: https://www.dasglashaus.at/deli"
     },
     {
       "name": "Topf und Deckel",
       "url": "https://www.topfdeckel.at/",
       "items": [],
-      "scraped_at": "2026-12-21T19:55:29.167645",
+      "scraped_at": "2026-12-22T17:28:56.997772",
       "available": true,
       "extraction_method": "Selenium + LLM (groq)"
+    },
+    {
+      "name": "Pasta Food Truck",
+      "url": "https://pastaheld.at",
+      "items": [
+        {
+          "name": "Pasta dishes with fresh ingredients",
+          "price": "€8-13",
+          "description": "Available on tuesday"
+        }
+      ],
+      "scraped_at": "2026-12-22T17:28:57.060125",
+      "available": true,
+      "type": "food_truck"
     },
     {
       "name": "Fat Monk Bowls",
@@ -36,16 +50,18 @@
           "description": "Prebuilt or custom bowls"
         }
       ],
-      "scraped_at": "2026-12-21T19:55:29.232189",
+      "scraped_at": "2026-12-22T17:28:57.127344",
       "available": true,
       "extraction_method": "Static menu"
     }
   ],
-  "errors": [],
+  "errors": [
+    "Error scraping DELI Glashaus: 403 Client Error: Forbidden for url: https://www.dasglashaus.at/deli"
+  ],
   "stats": {
-    "total_restaurants": 4,
+    "total_restaurants": 5,
     "successful": 4,
-    "failed": 0,
-    "total_items": 1
+    "failed": 1,
+    "total_items": 2
   }
 }
