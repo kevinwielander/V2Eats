@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-29T18:15:45.372485",
+  "last_updated": "2026-12-30T21:12:59.440314",
   "llm_provider": "claude",
   "restaurants": [
     {
       "name": "WU Mensa",
       "url": "https://www.wumensa.at/menueplan-english/",
       "items": [],
-      "scraped_at": "2026-12-29T18:15:32.804868",
+      "scraped_at": "2026-12-30T21:12:44.548777",
       "available": true,
       "extraction_method": "LLM (claude)"
     },
@@ -14,7 +14,7 @@
       "name": "DELI Glashaus",
       "url": "https://www.dasglashaus.at/deli",
       "items": [],
-      "scraped_at": "2026-12-29T18:15:33.509604",
+      "scraped_at": "2026-12-30T21:12:45.297318",
       "available": false,
       "error": "403 Client Error: Forbidden for url: https://www.dasglashaus.at/deli"
     },
@@ -22,23 +22,9 @@
       "name": "Topf und Deckel",
       "url": "https://www.topfdeckel.at/",
       "items": [],
-      "scraped_at": "2026-12-29T18:15:45.088650",
+      "scraped_at": "2026-12-30T21:12:59.354488",
       "available": true,
       "extraction_method": "Selenium + LLM (groq)"
-    },
-    {
-      "name": "Pasta Food Truck",
-      "url": "https://pastaheld.at",
-      "items": [
-        {
-          "name": "Pasta dishes with fresh ingredients",
-          "price": "€8-13",
-          "description": "Available on tuesday"
-        }
-      ],
-      "scraped_at": "2026-12-29T18:15:45.240190",
-      "available": true,
-      "type": "food_truck"
     },
     {
       "name": "Fat Monk Bowls",
@@ -50,7 +36,7 @@
           "description": "Prebuilt or custom bowls"
         }
       ],
-      "scraped_at": "2026-12-29T18:15:45.372416",
+      "scraped_at": "2026-12-30T21:12:59.440246",
       "available": true,
       "extraction_method": "Static menu"
     }
@@ -59,9 +45,9 @@
     "Error scraping DELI Glashaus: 403 Client Error: Forbidden for url: https://www.dasglashaus.at/deli"
   ],
   "stats": {
-    "total_restaurants": 5,
-    "successful": 4,
+    "total_restaurants": 4,
+    "successful": 3,
     "failed": 1,
-    "total_items": 2
+    "total_items": 1
   }
 }
