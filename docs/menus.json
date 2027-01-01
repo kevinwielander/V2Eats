@@ -1,12 +1,12 @@
 {
-  "last_updated": "2027-01-01T18:04:28.034606",
+  "last_updated": "2027-01-01T18:27:18.889985",
   "llm_provider": "claude",
   "restaurants": [
     {
       "name": "WU Mensa",
       "url": "https://www.wumensa.at/menueplan-english/",
       "items": [],
-      "scraped_at": "2027-01-01T18:04:18.706744",
+      "scraped_at": "2027-01-01T18:27:06.843891",
       "available": true,
       "extraction_method": "LLM (claude)"
     },
@@ -14,7 +14,7 @@
       "name": "DELI Glashaus",
       "url": "https://www.dasglashaus.at/deli",
       "items": [],
-      "scraped_at": "2027-01-01T18:04:20.156471",
+      "scraped_at": "2027-01-01T18:27:07.093468",
       "available": false,
       "error": "403 Client Error: Forbidden for url: https://www.dasglashaus.at/deli"
     },
@@ -22,7 +22,7 @@
       "name": "Topf und Deckel",
       "url": "https://www.topfdeckel.at/",
       "items": [],
-      "scraped_at": "2027-01-01T18:04:27.974448",
+      "scraped_at": "2027-01-01T18:27:18.824423",
       "available": true,
       "extraction_method": "Selenium + LLM (groq)"
     },
@@ -36,7 +36,7 @@
           "description": "Prebuilt or custom bowls"
         }
       ],
-      "scraped_at": "2027-01-01T18:04:28.034559",
+      "scraped_at": "2027-01-01T18:27:18.889915",
       "available": true,
       "extraction_method": "Static menu"
     }
